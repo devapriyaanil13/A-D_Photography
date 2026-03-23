@@ -1,228 +1,77 @@
-body {
-    background: white;
-    font-family: "Playfair Display", serif;
-    color: black;
-}
+/* ---------------------- HOME SPECIFIC CSS ---------------------- */
 
-.brandtitle {
-    font-size: 35px;
-    color: black;
-    letter-spacing: 3px;
-    margin-left: 20px;
-}
-/* ---------------------- NAVBAR ---------------------- */
-
-.navbar {
-    background: rgba(255, 255, 255, 0.85);
-    backdrop-filter: blur(8px);
-    padding-top: 18px;
-    padding-bottom: 18px;
-}
-
-.navbarbrand img {
-    border: 2px solid #C9A86A;
-    padding: 2px;
-}
-
-.brandtitle {
-    font-size: 26px;
-    font-weight: 600;
-    margin-left: 15px;
-    color: #111;
-    font-family: "Playfair Display", serif;
-    letter-spacing: 4px;
-}
-
-.nav-link {
-    font-size: 17px;
-    font-family: "Poppins", sans-serif;
-    margin-left: 15px;
-    position: relative;
-}
-
-.nav-link::after {
-    content: "";
-    position: absolute;
-    bottom: -3px;
-    left: 0;
-    width: 0%;
-    height: 2px;
-    background: #C9A86A;
-    transition: 0.3s;
-}
-
-.nav-link:hover::after,
-.nav-link.active::after {
-    width: 100%;
-}
-
-/* ---------------------- HERO SECTION ---------------------- */
-
+/* HERO SECTION - Responsive */
 .hero {
     position: relative;
     width: 100%;
-}
-
-.heroimg {
-    height: 700px;
-    object-fit: cover;
-    filter: brightness(70%);
-}
-
-/* Elegant centered text */
-.herotext {
-    position: absolute;
-    top: 45%;
-    left: 50%;
-    transform: translate(-50%, -50%);
-    text-align: center;
-    color: white;
-}
-
-.herotext h1 {
-    font-size: 60px;
-    font-family: "Playfair Display", serif;
-    font-weight: 700;
-    letter-spacing: 3px;
-    text-shadow: 0 4px 15px rgba(0,0,0,0.45);
-}
-
-.herotext p {
-    font-size: 22px;
-    margin-top: 8px;
-    letter-spacing: 1px;
-}
-
-.btngold {
-    margin-top: 20px;
-    padding: 12px 32px;
-    background: #C9A86A;
-    color: white;
-    border: none;
-    font-size: 18px;
-    letter-spacing: 1px;
-    border-radius: 2px;
-    transition: 0.3s;
-}
-
-.btngold:hover {
-    background: #b89350;
-    transform: translateY(-3px);
-}
-
-/* Soft gold underline divider */
-.goldline {
-    width: 150px;
-    height: 3px;
-    background: #C9A86A;
-    margin-left: 650px;
-}
-
-/* STORY */
-.sectiontitle {
-    font-size: 34px;
-    letter-spacing: 2px;
-}
-
-.sectiontext {
-    font-size: 18px;
-    width: 70%;
-    margin: auto;
-    color: #444;
-}
-
-/* CARDS */
-.luxcard {
-    background: white;
-    padding: 15px;
-    border: 1px solid #dfdfdf;
-    box-shadow: 0 5px 12px rgba(0,0,0,0.08);
-    text-align: center;
-    transition: 0.3s;
-}
-
-.luxcard img {
-    height: 260px;
-    object-fit: cover;
-    border-radius: 4px;
-}
-
-.luxcard h3 {
-    margin-top: 12px;
-    color: #C9A86A;
-}
-
-.luxcard:hover {
-    transform: translateY(-5px);
-    box-shadow: 0 12px 20px rgba(0,0,0,0.15);
-}
-
-/* FOOTER */
-.footer {
-    background: black;
-    color: white;
-    margin-top: 70px;
-    padding: 40px 0;
-}
-
-.footerbrand {
-    font-size: 26px;
-    font-weight: bold;
-    color: #C9A86A;
-}
-
-.footertext {
-    color: #ddd;
-    margin-top: 10px;
-}
-
-.footertitle {
-    color: #C9A86A;
-    margin-bottom: 15px;
-}
-
-.footerlist {
-    list-style: none;
-    padding: 0;
-}
-
-.footerlist li a {
-    color: white;
-    text-decoration: none;
-    display: block;
-    padding: 4px 0;
-}
-
-.footerlist li a:hover {
-    color: #C9A86A;
-}
-
-.socials {
+    min-height: 100vh;
+    padding-top: 80px; /* offset for navbar */
+    background: url('../Images/alvin-mahmudov-9_XfcBxf_uo-unsplash.jpg') center top / cover no-repeat scroll;
     display: flex;
-    gap: 12px;
+    align-items: center;
+    justify-content: center;
+    margin-top: -80px; /* pull under the navbar */
+}
+.hero::before {
+    content: "";
+    position: absolute;
+    top: 0; left: 0; right: 0; bottom: 0;
+    background: rgba(0, 0, 0, 0.45); 
+    z-index: 1;
+}
+.text-shadow {
+    text-shadow: 2px 2px 12px rgba(0,0,0,0.9);
 }
 
-.socialicon {
-    width: 35px;
-    height: 35px;
-    filter: brightness(90%);
-    transition: 0.3s;
+/* CARDS & IMAGES */
+.about-img {
+    aspect-ratio: 4/5; /* Portrait feels natural for people */
+    width: 100%;
+    object-fit: cover;
+    object-position: center top;
 }
 
-.socialicon:hover {
-    filter: brightness(120%);
+.servicecard {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+.servicecard:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(0,0,0,0.15) !important;
+}
+.servicecard img {
+    aspect-ratio: 4/3;
+    width: 100%;
+    object-fit: cover;
+    object-position: center top;
 }
 
-.footerline {
-    border: none;
-    border-top: 1px solid #444;
-    margin-top: 25px;
+.portfoliocard {
+    transition: transform 0.3s ease, filter 0.3s ease;
+    cursor: pointer;
+    aspect-ratio: 4/5; /* Better for portraits than square */
+    width: 100%;
+    object-fit: cover;
+    object-position: center top; /* Prevent cutting off heads */
+    background-color: #f0f0f0; /* Fallback if image loading is slow */
+    min-height: 250px;
+}
+.portfoliocard:hover {
+    transform: scale(1.03);
+    filter: brightness(1.1);
 }
 
-.copyright {
-    text-align: center;
-    margin-top: 15px;
-    color: #ccc;
-    letter-spacing: 1px;
-    font-size: 15px;
+/* Mobile Adjustments */
+@media (max-width: 768px) {
+    .brandtitle {
+        display: none !important;
+    }
+    .hero h1 {
+        font-size: 2.2rem;
+    }
+    .hero p {
+        font-size: 1.1rem;
+    }
+    .hero-box {
+        padding: 2rem 1rem;
+    }
 }

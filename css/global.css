@@ -1,0 +1,102 @@
+/* ---------------------- GLOBAL CSS ---------------------- */
+
+@import url('https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,600;0,700;1,400&family=Montserrat:wght@300;400;500;600&display=swap');
+
+:root {
+    --clr-gold: #D4AF37;
+    --clr-gold-light: #F3E5AB;
+    --clr-gold-dark: #B8860B;
+    --clr-dark: #121212;
+    --clr-dark-gray: #1E1E1E;
+    --clr-light: #F9F9F9;
+    --clr-gray: #757575;
+    
+    --font-heading: 'Playfair Display', serif;
+    --font-body: 'Montserrat', sans-serif;
+
+    --transition-fast: 0.2s ease-in-out;
+    --transition-smooth: 0.4s cubic-bezier(0.25, 0.8, 0.25, 1);
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-body);
+    background-color: var(--clr-light);
+    color: var(--clr-dark);
+    margin: 0;
+    padding: 0;
+    overflow-x: hidden;
+}
+
+/* Typography Overrides */
+h1, h2, h3, h4, h5, h6, .brandtitle, .sectiontitle {
+    font-family: var(--font-heading);
+    color: var(--clr-dark);
+}
+
+/* Glassmorphism utility */
+.nav-glass {
+    background: rgba(255, 255, 255, 0.9);
+    backdrop-filter: blur(12px);
+    -webkit-backdrop-filter: blur(12px);
+    border-bottom: 1px solid rgba(0, 0, 0, 0.05);
+    transition: all 0.3s ease;
+}
+
+/* Nav Links */
+.nav-link {
+    font-size: 16px;
+    font-weight: 500;
+    margin-left: 15px;
+    color: var(--clr-dark-gray) !important;
+    position: relative;
+    transition: var(--transition-fast);
+}
+
+.nav-link:hover, .nav-link.active {
+    color: var(--clr-gold-dark) !important;
+}
+
+/* Animations */
+@keyframes fadeInUp {
+    from { opacity: 0; transform: translateY(30px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+.animate-fade-in {
+    animation: fadeInUp 1s var(--transition-smooth) forwards;
+}
+
+/* Scrollbar */
+::-webkit-scrollbar { width: 8px; }
+::-webkit-scrollbar-track { background: var(--clr-light); }
+::-webkit-scrollbar-thumb { background: var(--clr-gold); border-radius: 4px; }
+::-webkit-scrollbar-thumb:hover { background: var(--clr-gold-dark); }
+
+/* Buttons */
+.btngold {
+    background-color: var(--clr-gold) !important;
+    color: #fff !important;
+    border: none;
+    transition: var(--transition-smooth);
+}
+
+.btngold:hover {
+    background-color: var(--clr-gold-dark) !important;
+    transform: translateY(-2px);
+}
+
+/* Divider Links */
+.goldline {
+    height: 3px;
+    width: 100%;
+    background: linear-gradient(90deg, transparent, var(--clr-gold), transparent);
+}
+.goldline-short {
+    height: 3px;
+    width: 60px;
+    background: var(--clr-gold);
+}
